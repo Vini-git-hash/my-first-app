@@ -1,0 +1,9 @@
+Trigger:
+ Branches:
+  include:
+   -main
+
+Pool:
+ VmImage: ubhuntu-latest
+Steps:
+  -Script: echo "Hello from github to azure Devops!"
